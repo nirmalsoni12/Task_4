@@ -1,0 +1,38 @@
+/* Changed complete web page style */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Changed nature image content block by margin or padding */
+.content{
+    width: 50vw;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    margin-left: 25vw;
+    margin-right: 25vw;
+}
+
+
+/* Changed nature image width and height */ 
+#nature{
+    width: 100%;
+    max-height: 70vh;
+    display: block;
+}
+
+
+/* Changed click me button appearance */
+#click {
+    text-align: center;
+    height: 5vh;
+    width: 100%;
+    background: linear-gradient(to right, orange, limegreen);
+    border: none;
+    font-size: 20px;
+    color: white;
+    display: block;
+    margin: auto;
+}
