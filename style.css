@@ -27,7 +27,7 @@
 /* Changed click me button appearance */
 #click {
     text-align: center;
-    height: 5vh;
+    height: 10vh;
     width: 100%;
     background: linear-gradient(to right, orange, limegreen);
     border: none;
